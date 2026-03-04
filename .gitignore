@@ -10,6 +10,11 @@ design-system/
 generated/
 uipro/.cache/
 
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
 # Local IDE config with credentials — do not commit
 .vscode/mcp.json
 
