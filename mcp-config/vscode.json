@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "twentyFirstApiKey",
+      "description": "21st.dev Magic API Key (get from https://21st.dev/magic/console)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "@21st-dev/magic": {
+      "command": "npx",
+      "args": ["-y", "@21st-dev/magic@latest"],
+      "env": {
+        "API_KEY": "${input:twentyFirstApiKey}"
+      }
+    }
+  }
+}

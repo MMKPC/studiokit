@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cinematic Games Showcase</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#bc06f9",
+                        "background-light": "#f8f5f8",
+                        "background-dark": "#1e0f23",
+                        "surface-dark": "rgba(30, 15, 35, 0.7)",
+                        "accent-cyan": "#00f0ff"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(30, 15, 35, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(188, 6, 249, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(188, 6, 249, 0.15);
+        }
+        
+        .glow-text {
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen antialiased selection:bg-primary selection:text-white">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b-0 border-primary/20">
+<div class="max-w-[1440px] mx-auto flex items-center justify-between px-10 py-4">
+<div class="flex items-center gap-4 text-slate-900 dark:text-white group cursor-pointer">
+<div class="size-8 text-primary group-hover:text-accent-cyan transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">sports_esports</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight uppercase tracking-widest group-hover:text-accent-cyan transition-colors duration-300 glow-text">Cinematic Studios</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-end gap-12 items-center">
+<div class="flex items-center gap-8">
+<a class="text-sm font-semibold uppercase tracking-widest text-slate-400 hover:text-accent-cyan transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold uppercase tracking-widest text-accent-cyan glow-text" href="#">Games</a>
+<a class="text-sm font-semibold uppercase tracking-widest text-slate-400 hover:text-accent-cyan transition-colors" href="#">About</a>
+<a class="text-sm font-semibold uppercase tracking-widest text-slate-400 hover:text-accent-cyan transition-colors" href="#">Careers</a>
+</div>
+<button class="flex items-center justify-center rounded bg-primary hover:bg-primary/80 transition-colors h-10 px-6 text-white text-sm font-bold uppercase tracking-widest shadow-[0_0_15px_rgba(188,6,249,0.5)]">
+                        Store
+                    </button>
+</nav>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full">
+<!-- Hero Section / Title -->
+<section class="pt-32 pb-16 px-10 max-w-[1440px] mx-auto">
+<div class="flex flex-col gap-4">
+<h1 class="text-5xl md:text-7xl font-black uppercase tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent-cyan pb-2 glow-text">Our Games</h1>
+<p class="text-xl md:text-2xl text-slate-400 font-medium max-w-2xl border-l-4 border-primary pl-4">Experience our latest AAA titles in breathtaking detail. Next-generation narratives await.</p>
+</div>
+</section>
+<!-- Game Showcase 1: Project Neon -->
+<section class="relative min-h-[80vh] w-full flex items-center justify-center overflow-hidden mb-24">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Cyberpunk neon city street at night" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAf7_1NtEFP15bbXXoaXqkvfgR6kuRbRca93SxxHj_wh07z-tuoK9MLzv3iA8SxrkDxwCvo7MyWXY5nDvUN4NmMen7xUfubcdQSx6cPoRJgfc6c1cUb878nbq7tqfpTxW1_pjObvVzAmgj6M1skPjVa4AhKVfVRODNOC8iQmn9UG36iWmZOLRQxwjLdgjyGU3rbjymjHqyENGJHL-UVcHWM81MZKp-C3BFHZYCQixZureP8I5u9MV5Yma4gyD8sInbySpFtFnmrRBo");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/50 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-10 flex flex-col md:flex-row items-end md:items-center justify-between gap-12">
+<div class="glass-panel p-8 md:p-12 rounded-xl max-w-2xl transform translate-y-12 md:translate-y-0 relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-accent-cyan shadow-[0_0_20px_#00f0ff]"></div>
+<div class="flex items-center gap-3 mb-4">
+<span class="px-3 py-1 rounded bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider border border-primary/30">Action RPG</span>
+<span class="px-3 py-1 rounded bg-accent-cyan/10 text-accent-cyan text-xs font-bold uppercase tracking-wider border border-accent-cyan/30">Available Now</span>
+</div>
+<h2 class="text-6xl font-black uppercase tracking-tighter text-white mb-4 glow-text">Project Neon</h2>
+<p class="text-lg text-slate-300 mb-8 leading-relaxed font-medium">A cyberpunk thriller with neon accents and dramatic lighting. Navigate a sprawling metropolis where every shadow hides a corporate secret.</p>
+<div class="flex flex-wrap items-center gap-6">
+<button class="flex items-center justify-center rounded bg-accent-cyan text-background-dark hover:bg-white transition-colors h-12 px-8 text-base font-bold uppercase tracking-widest shadow-[0_0_20px_rgba(0,240,255,0.4)]">
+<span class="material-symbols-outlined mr-2">play_arrow</span>
+                                Trailer
+                            </button>
+<button class="flex items-center justify-center rounded border-2 border-primary/50 text-white hover:bg-primary/20 transition-colors h-12 px-8 text-base font-bold uppercase tracking-widest">
+                                Explore
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Game Showcase 2: Shadow Protocol -->
+<section class="relative min-h-[80vh] w-full flex items-center justify-center overflow-hidden mb-24">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Dark gritty tactical operations scene" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6SWfpCUXbehzpNtTkG24B26mJ9YG5tLbO7heMsO1xnTvwRZ0pl1iATVkT1yvNxgcF8d7g3kDkHvBDI9CXkicDtW5Pb_gi9WDH_edMkndfShZfrWtUTaTfj4T8Ekr5gAae4NUPhwvEsDPv8l63qn8ZBpXuk6Z1lifkkzTGESX3sX1yMzHwHbudfYkoPkkyueaszm4S4lKSvTcewqrvJ_SweI_VQIit2a0QeydzeDrkucOluWaKAExDFicf0vJziucJtt_XWnbsYCM");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/60 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-l from-background-dark via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-10 flex flex-col md:flex-row-reverse items-end md:items-center justify-between gap-12">
+<div class="glass-panel p-8 md:p-12 rounded-xl max-w-2xl transform translate-y-12 md:translate-y-0 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-1 h-full bg-primary shadow-[0_0_20px_#bc06f9]"></div>
+<div class="flex items-center gap-3 mb-4 justify-end">
+<span class="px-3 py-1 rounded bg-slate-800 text-slate-300 text-xs font-bold uppercase tracking-wider border border-slate-600">Stealth / Tactical</span>
+<span class="px-3 py-1 rounded bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider border border-primary/30">Early Access</span>
+</div>
+<h2 class="text-5xl md:text-6xl font-black uppercase tracking-tighter text-white mb-4 text-right">Shadow Protocol</h2>
+<p class="text-lg text-slate-300 mb-8 leading-relaxed font-medium text-right">Stealth action redefined. Master the shadows in a world where visibility is vulnerability. Execute precision strikes and vanish without a trace.</p>
+<div class="flex flex-wrap items-center justify-end gap-6">
+<button class="flex items-center justify-center rounded border-2 border-accent-cyan/50 text-white hover:bg-accent-cyan/20 transition-colors h-12 px-8 text-base font-bold uppercase tracking-widest">
+                                Explore
+                            </button>
+<button class="flex items-center justify-center rounded bg-primary text-white hover:bg-white hover:text-primary transition-colors h-12 px-8 text-base font-bold uppercase tracking-widest shadow-[0_0_20px_rgba(188,6,249,0.4)]">
+<span class="material-symbols-outlined mr-2">shopping_cart</span>
+                                Buy Now
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Game Showcase 3: Aether Void -->
+<section class="relative min-h-[80vh] w-full flex items-center justify-center overflow-hidden mb-24">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Deep space galaxy nebula starfield" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfxlh14_xQUQZZ5Sfylza8WyvATSii1OH1rV4KW8v98cY-naX24rhkfMYfbUSE8R-Fqsb1caCZBdDYneYKQJ-o1Owg88J9bgYs5BKCtz5jrPIobPZaJkmm8WfZjNpOG0SNoC32-IsiBAz71kbhsnX7umQY1AmN1YuDtfYv1_dpqK_L9rLQQYbhE_FdLM_UMCFxQD8HXVEQTtdM6sfmLFe4bEH8RNlVBcDBlIRKqbGQgtnPKLxYJUjgFon7lZta12kUKTk9m4dB1YM");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/40 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-10 flex flex-col md:flex-row items-end md:items-center justify-between gap-12">
+<div class="glass-panel p-8 md:p-12 rounded-xl max-w-2xl transform translate-y-12 md:translate-y-0 relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-white shadow-[0_0_20px_#ffffff]"></div>
+<div class="flex items-center gap-3 mb-4">
+<span class="px-3 py-1 rounded bg-indigo-900/50 text-indigo-300 text-xs font-bold uppercase tracking-wider border border-indigo-500/30">Grand Strategy</span>
+<span class="px-3 py-1 rounded bg-slate-800 text-slate-400 text-xs font-bold uppercase tracking-wider border border-slate-600">Coming 2025</span>
+</div>
+<h2 class="text-6xl font-black uppercase tracking-tighter text-white mb-4 tracking-[0.05em]">Aether Void</h2>
+<p class="text-lg text-slate-300 mb-8 leading-relaxed font-medium">Conquer the cosmos in this visually stunning space epic. Manage fleets, negotiate treaties, and uncover the mysteries of an ancient galactic civilization.</p>
+<div class="flex flex-wrap items-center gap-6">
+<button class="flex items-center justify-center rounded bg-white text-background-dark hover:bg-slate-200 transition-colors h-12 px-8 text-base font-bold uppercase tracking-widest shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+<span class="material-symbols-outlined mr-2">notifications_active</span>
+                                Wishlist
+                            </button>
+<button class="flex items-center justify-center rounded border-2 border-white/30 text-white hover:bg-white/10 transition-colors h-12 px-8 text-base font-bold uppercase tracking-widest">
+                                Dev Blog
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-primary/20 bg-background-dark py-12 px-10">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-4 text-slate-900 dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-2xl">sports_esports</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight uppercase tracking-widest">Cinematic Studios</h2>
+</div>
+<div class="text-slate-500 text-sm font-medium">
+                    © 2024 Cinematic Studios. All rights reserved.
+                </div>
+</div>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,25 @@
+{
+  "name": "studiokit",
+  "version": "0.1.0-alpha",
+  "type": "module",
+  "description": "Scaffold production-ready Next.js sites from a single text prompt. Powered by Gemini + shadcn + 21st.dev.",
+  "author": "MMKPC Studios — Matt Mitchell (2026)",
+  "license": "MIT",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "generate:gamedev": "node scripts/generate.js --name gamedev-site",
+    "setup": "node scripts/setup.js",
+    "doctor": "node scripts/doctor.js",
+    "test-pipeline": "node scripts/test-pipeline.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "chalk": "^5.6.2",
+    "dotenv": "^16.0.0",
+    "fs-extra": "^11.3.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

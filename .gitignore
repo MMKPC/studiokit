@@ -1,0 +1,18 @@
+.env
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+dist/
+.next/
+out/
+design-system/
+generated/
+uipro/.cache/
+
+# Local IDE config with credentials — do not commit
+.vscode/mcp.json
+
+# Debug artifacts from pipeline runs
+stitch_screen_raw.json
+stitch_screen_code_raw.txt
