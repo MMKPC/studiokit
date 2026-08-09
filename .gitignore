@@ -21,3 +21,10 @@ __pycache__/
 # Debug artifacts from pipeline runs
 stitch_screen_raw.json
 stitch_screen_code_raw.txt
+
+# ROM images and extracted assets (copyrighted; study locally only)
+*.sfc
+*.smc
+*.srm
+scripts/romkit/out/
+scripts/romkit/__pycache__/
