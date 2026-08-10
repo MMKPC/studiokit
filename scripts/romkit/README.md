@@ -11,6 +11,7 @@ own engine work.
 | --- | --- |
 | `extract.py` | Generic survey: grayscale 4bpp/2bpp tile sheets per 64 KiB, heuristic palette scan, colorized preview sheets |
 | `mmx1.py` | Mega Man X (SNES) stage extractor: decompresses stage tilesets, applies real palettes, reconstructs full stage maps |
+| `gfxdump.py` | Dumps all 169 compressed graphics archives (24,021 tiles) with optional contact sheets |
 | `snesgfx.py` | SNES primitives: 2bpp/4bpp planar tile decode, BGR555 color, palette scan heuristic |
 | `snespng.py` | Minimal PNG writer (RGB + indexed), no dependencies |
 
@@ -23,6 +24,9 @@ python3 extract.py game.sfc outdir --bpp 4
 # Mega Man X stage extraction (all 13 stages)
 python3 mmx1.py mmx.sfc outdir
 # -> NN_name_map.png (full stage), NN_name_tiles.png (VRAM tileset)
+
+# Dump every compressed graphics archive in the ROM
+python3 gfxdump.py mmx.sfc outdir --sheets
 ```
 
 ## Mega Man X data format notes
